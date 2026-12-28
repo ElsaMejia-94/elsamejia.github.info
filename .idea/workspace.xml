@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9d933215-2bc6-4bae-a737-4decb6605f0a" name="Changes" comment="Agrego login.py paraq comprobar pruebas de usuario" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="eeabb10f02451cd9df1b5f1d699fc2f06a1a5c15" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ElsaMejia-94"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ElsaMejia-94/elsamejia.github.info",
+    "accountId": "8be4caa0-f7c9-4a43-b8eb-79e002c0a4a4"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.0469343016376546E-118" />
+      <entry key="S5" value="3.6879895318755464E-47" />
+      <entry key="S10" value="2.1793965886711442E-23" />
+      <entry key="S30" value="1.7310127280362753E-7" />
+      <entry key="S60" value="0.0019162577982278401" />
+      <entry key="M2" value="0.2398086158210742" />
+      <entry key="M5" value="5.335980262010106" />
+      <entry key="M10" value="16.42380850548772" />
+      <entry key="M15" value="24.516886779457604" />
+      <entry key="M30" value="37.861100698147325" />
+      <entry key="H1" value="48.19513248488436" />
+      <entry key="H2" value="54.884969034591066" />
+      <entry key="H4" value="58.73931465359888" />
+      <entry key="D1" value="62.259195134637956" />
+      <entry key="W1" value="62.893384199078696" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000469" />
+      <entry key="S2" value="1.0004654778053166" />
+      <entry key="S5" value="1.0464686003092716" />
+      <entry key="S10" value="1.2155657679439653" />
+      <entry key="S30" value="1.5995980026160659" />
+      <entry key="S60" value="1.7749192118047605" />
+      <entry key="M2" value="1.904094909258468" />
+      <entry key="M5" value="2.175575112462469" />
+      <entry key="M10" value="2.449553227536514" />
+      <entry key="M15" value="2.5917098260453293" />
+      <entry key="M30" value="2.7716492176202916" />
+      <entry key="H1" value="2.8790007683480643" />
+      <entry key="H2" value="2.9376870627002796" />
+      <entry key="H4" value="2.9683760407145843" />
+      <entry key="D1" value="2.994663172892795" />
+      <entry key="W1" value="2.999235959313807" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.8626531013995635E-9" />
+      <entry key="MS500" value="0.019559319666468775" />
+      <entry key="S2" value="0.3740741948600546" />
+      <entry key="S5" value="0.7001317644507372" />
+      <entry key="S10" value="0.9807777780224286" />
+      <entry key="S30" value="1.4786833786358042" />
+      <entry key="S60" value="1.7065343416593193" />
+      <entry key="M2" value="2.1052552493369507" />
+      <entry key="M5" value="7.4928350604107825" />
+      <entry key="M10" value="18.861902514692396" />
+      <entry key="M15" value="27.100128496410008" />
+      <entry key="M30" value="40.62793842410858" />
+      <entry key="H1" value="51.07153809021941" />
+      <entry key="H2" value="57.821303335723826" />
+      <entry key="H4" value="61.70699932806966" />
+      <entry key="D1" value="65.25374088468105" />
+      <entry key="W1" value="65.89260332835792" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3O7O2kXwwUfn3HCoW9s4GntDKlY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "c969200f",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9d933215-2bc6-4bae-a737-4decb6605f0a" name="Changes" comment="" />
+      <created>1798490934045</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798490934045</updated>
+      <workItem from="1798490935105" duration="4446000" />
+    </task>
+    <task id="LOCAL-00001" summary="Añadir comprobaciòn de acceso :D">
+      <option name="closed" value="true" />
+      <created>1798491693100</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798491693100</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Agrego login.py paraq comprobar pruebas de usuario">
+      <option name="closed" value="true" />
+      <created>1798494634911</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798494634911</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/detached" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Añadir comprobaciòn de acceso :D" />
+    <MESSAGE value="Agrego login.py paraq comprobar pruebas de usuario" />
+    <option name="LAST_COMMIT_MESSAGE" value="Agrego login.py paraq comprobar pruebas de usuario" />
+  </component>
+</project>
